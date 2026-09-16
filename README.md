@@ -8,7 +8,7 @@ A confidence score is only useful if something is actually willing to act on it.
 
 ## What it does
 
-veto-authority is the enforcement layer: below a quality floor, output is blocked rather than passed along. The floor isn't static — it decays over time, R(t), so a veto has to keep earning its authority rather than silently gating everything forever based on a stale threshold. A system that's been reliably correct for a while gets more latitude than one still finding its footing.
+veto-authority is the enforcement layer: below a quality floor, output is blocked rather than passed along. The floor isn't static: it decays over time, R(t), so a veto has to keep earning its authority rather than silently gating everything forever based on a stale threshold. A system that's been reliably correct for a while gets more latitude than one still finding its footing.
 
 ## Part of a family
 
